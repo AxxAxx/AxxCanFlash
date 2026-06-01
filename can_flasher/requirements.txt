@@ -1,0 +1,4 @@
+python-can>=4.0
+python-can[ixxat]
+python-can[kvaser]
+colorama

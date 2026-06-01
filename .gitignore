@@ -1,0 +1,37 @@
+# Build artifacts
+bootloader/build/
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.su
+*.cyclo
+*.list
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# IDE files
+.project
+.cproject
+.mxproject
+.settings/
+.vscode/
+.idea/
+*.launch
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
